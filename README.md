@@ -1,5 +1,7 @@
 # Accounting Atlas
 
+**[Open Accounting Atlas](https://moheb-k.github.io/accounting-atlas/)** in your browser. Nothing to download.
+
 An interactive map of 42 organizations that write, enforce and oversee U.S. and international accounting and auditing standards. It's built for accounting students.
 
 ## What's in it
@@ -11,15 +13,9 @@ An interactive map of 42 organizations that write, enforce and oversee U.S. and 
 - **Glossary:** common acronyms in plain English.
 - **Test yourself:** quizzes and flashcards built from the same data as the map. Progress stays in your browser.
 
-## Run it
+## Run your own copy
 
-Open `index.html` in a browser. There's nothing to install or build. You need an internet connection because the page loads D3 and its font from the web.
-
-## Host it on GitHub Pages
-
-1. In the repository, open **Settings**, then **Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Pick the `main` branch and the `/ (root)` folder, then save.
+Download `index.html` and open it in a browser. There's nothing to install or build. You need an internet connection because the page loads D3 and its font from the web.
 
 ## How current it is
 
